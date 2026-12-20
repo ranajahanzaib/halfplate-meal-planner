@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797678484795,
+      "tag": "0000_lively_devos",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797679416497,
+      "tag": "0001_food_search",
+      "breakpoints": true
+    }
+  ]
+}

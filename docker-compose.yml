@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: halfplate
+      POSTGRES_PASSWORD: halfplate
+      POSTGRES_DB: halfplate
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - halfplate-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U halfplate"]
+      interval: 5s
+      retries: 10
+volumes:
+  halfplate-data:
