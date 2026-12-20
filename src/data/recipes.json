@@ -1,0 +1,314 @@
+[
+  [
+    "Greek yogurt & berries",
+    "Breakfast",
+    "yogurt:100 berries:50",
+    "Mix the yogurt and berries in a bowl."
+  ],
+  [
+    "Chicken & quinoa bowl",
+    "Lunch",
+    "chicken:70 quinoa:60 broccoli:40 avocado:30",
+    "Warm the chicken, quinoa and broccoli. Slice the avocado and arrange on top."
+  ],
+  [
+    "Salmon & roasted vegetables",
+    "Dinner",
+    "salmon:80 broccoli:70 sweetpotato:70 oil:5",
+    "Warm the cooked salmon, broccoli and sweet potato. Drizzle with olive oil."
+  ],
+  [
+    "Strawberry yogurt cup",
+    "Breakfast",
+    "yogurt:120 strawberry:60 walnuts:10",
+    "Slice the strawberries and spoon over yogurt. Scatter chopped walnuts on top."
+  ],
+  [
+    "Banana walnut yogurt",
+    "Breakfast",
+    "yogurt:100 banana:60 walnuts:12",
+    "Slice the banana into yogurt and finish with chopped walnuts."
+  ],
+  [
+    "Apple cottage bowl",
+    "Breakfast",
+    "cottage:120 apple:70 walnuts:10",
+    "Dice the apple and fold into cottage cheese. Sprinkle with walnuts."
+  ],
+  [
+    "Pumpkin yogurt swirl",
+    "Breakfast",
+    "yogurt:110 pumpkin:60 banana:40",
+    "Stir pumpkin into yogurt and top with sliced banana."
+  ],
+  [
+    "Berry cottage cup",
+    "Breakfast",
+    "cottage:120 berries:50 strawberry:40",
+    "Layer cottage cheese with blueberries and sliced strawberries."
+  ],
+  [
+    "Avocado egg plate",
+    "Breakfast",
+    "egg:90 avocado:60 tomato:50",
+    "Slice the cooked eggs and avocado. Serve alongside chopped tomato."
+  ],
+  [
+    "Spinach egg bowl",
+    "Breakfast",
+    "egg:90 spinach:35 avocado:50 oil:5",
+    "Wilt the spinach in oil. Add sliced cooked eggs and avocado."
+  ],
+  [
+    "Savory cottage cucumber",
+    "Breakfast",
+    "cottage:120 cucumber:60 tomato:50 oil:5",
+    "Chop cucumber and tomato. Spoon over cottage cheese and drizzle with oil."
+  ],
+  [
+    "Banana pumpkin cup",
+    "Breakfast",
+    "yogurt:100 pumpkin:55 banana:55 walnuts:10",
+    "Blend pumpkin with yogurt. Top with banana and chopped walnuts."
+  ],
+  [
+    "Apple berry cup",
+    "Snack",
+    "yogurt:80 apple:50 berries:40",
+    "Dice the apple and layer with yogurt and blueberries."
+  ],
+  [
+    "Carrot hummus plate",
+    "Snack",
+    "hummus:60 carrot:90 cucumber:50",
+    "Cut carrots and cucumber into sticks and serve with hummus."
+  ],
+  [
+    "Strawberry walnut bowl",
+    "Snack",
+    "strawberry:90 cottage:70 walnuts:10",
+    "Slice strawberries and serve with cottage cheese and walnuts."
+  ],
+  [
+    "Avocado cucumber dip",
+    "Snack",
+    "avocado:65 cucumber:70 yogurt:40 lemon:5",
+    "Mash avocado with yogurt and lemon. Serve with cucumber slices."
+  ],
+  [
+    "Tomato feta bites",
+    "Snack",
+    "tomato:90 feta:35 cucumber:50",
+    "Dice the vegetables and crumble feta over them."
+  ],
+  [
+    "Sweet pumpkin cup",
+    "Snack",
+    "pumpkin:60 yogurt:70 walnuts:10",
+    "Stir pumpkin into yogurt and scatter chopped walnuts over it."
+  ],
+  [
+    "Kidney bean corn bowl",
+    "Lunch",
+    "rice:90 corn:60 kidneybeans:80 avocado:50 tomato:50",
+    "Warm cooked rice, corn and kidney beans. Add chopped tomato and avocado."
+  ],
+  [
+    "Chickpea cucumber salad",
+    "Lunch",
+    "chickpeas:100 cucumber:70 tomato:60 oil:5 lemon:10",
+    "Toss cooked chickpeas with chopped cucumber and tomato. Dress with oil and lemon."
+  ],
+  [
+    "Lentil spinach salad",
+    "Lunch",
+    "lentils:110 spinach:35 tomato:60 feta:25",
+    "Toss cooked lentils with spinach and chopped tomato. Crumble feta over the salad."
+  ],
+  [
+    "Tuna avocado bowl",
+    "Lunch",
+    "tuna:80 avocado:60 cucumber:60 lemon:10",
+    "Drain the tuna. Add diced avocado and cucumber, then squeeze over lemon."
+  ],
+  [
+    "Quinoa feta salad",
+    "Lunch",
+    "quinoa:100 feta:30 cucumber:60 tomato:60 oil:5",
+    "Mix cooked quinoa with diced cucumber and tomato. Add feta and oil."
+  ],
+  [
+    "Chicken avocado salad",
+    "Lunch",
+    "chicken:85 avocado:60 spinach:35 tomato:50",
+    "Slice cooked chicken and avocado. Arrange over spinach and chopped tomato."
+  ],
+  [
+    "Black bean corn bowl",
+    "Lunch",
+    "rice:90 corn:60 avocado:50 tomato:50",
+    "Warm cooked rice and corn. Add chopped tomato and avocado."
+  ],
+  [
+    "Tofu quinoa greens",
+    "Lunch",
+    "tofu:90 quinoa:80 spinach:40 oil:5",
+    "Warm tofu and quinoa in oil. Fold in spinach until wilted."
+  ],
+  [
+    "Tuna pasta salad",
+    "Lunch",
+    "tuna:75 pasta:100 cucumber:50 lemon:10 oil:5",
+    "Toss cooked pasta with drained tuna and diced cucumber. Dress with lemon and oil."
+  ],
+  [
+    "Kidney bean tomato bowl",
+    "Lunch",
+    "kidneybeans:100 rice:90 tomato:60 pepper:40 oil:5",
+    "Warm cooked beans and rice. Add diced tomato and pepper with oil."
+  ],
+  [
+    "Hummus quinoa crunch",
+    "Lunch",
+    "hummus:60 quinoa:90 carrot:50 cucumber:50",
+    "Grate carrot and dice cucumber. Serve with cooked quinoa and hummus."
+  ],
+  [
+    "Salmon cucumber rice",
+    "Lunch",
+    "salmon:80 rice:90 cucumber:60 avocado:40",
+    "Warm cooked salmon and rice. Flake salmon over rice with cucumber and avocado."
+  ],
+  [
+    "Chickpea feta salad",
+    "Lunch",
+    "egg:80 potato:100 yogurt:40 cucumber:40",
+    "Chop cooked egg and potato. Fold with yogurt and diced cucumber."
+  ],
+  [
+    "Lentil sweet potato bowl",
+    "Lunch",
+    "lentils:100 sweetpotato:100 spinach:40 oil:5",
+    "Warm cooked lentils and sweet potato. Fold in spinach and drizzle with oil."
+  ],
+  [
+    "Chickpea feta pita bowl",
+    "Lunch",
+    "chickpeas:100 feta:35 pepper:60 cucumber:50",
+    "Toss cooked chickpeas with diced pepper and cucumber. Finish with crumbled feta."
+  ],
+  [
+    "Chicken broccoli rice",
+    "Dinner",
+    "chicken:90 rice:110 broccoli:80 oil:5",
+    "Warm cooked chicken, rice and broccoli together with oil."
+  ],
+  [
+    "Cod quinoa greens",
+    "Dinner",
+    "cod:90 quinoa:90 spinach:50 lemon:10",
+    "Warm cooked cod and quinoa. Wilt spinach separately and finish with lemon."
+  ],
+  [
+    "Tofu broccoli rice",
+    "Dinner",
+    "tofu:100 broccoli:90 rice:100 oil:5",
+    "Brown tofu in oil. Add cooked broccoli and warm through. Serve over rice."
+  ],
+  [
+    "Salmon sweet potato plate",
+    "Dinner",
+    "salmon:90 sweetpotato:110 spinach:40 lemon:10",
+    "Warm cooked salmon and sweet potato. Serve with wilted spinach and lemon."
+  ],
+  [
+    "Lentil mushroom rice",
+    "Dinner",
+    "lentils:100 mushroom:70 rice:100 oil:5",
+    "Warm cooked mushrooms and lentils in oil. Serve over warm rice."
+  ],
+  [
+    "Chicken pepper pasta",
+    "Dinner",
+    "chicken:90 pasta:110 pepper:60 oil:5",
+    "Saut\u00e9 diced pepper in oil. Add cooked chicken and pasta and warm through."
+  ],
+  [
+    "Cod potato greens",
+    "Dinner",
+    "cod:90 potato:110 spinach:50 oil:5",
+    "Warm cooked cod and potatoes. Wilt spinach in oil and serve alongside."
+  ],
+  [
+    "Chickpea spinach pasta",
+    "Dinner",
+    "chickpeas:100 pasta:100 spinach:40 oil:5",
+    "Warm cooked chickpeas and pasta in oil. Fold in spinach until wilted."
+  ],
+  [
+    "Tofu sweet potato plate",
+    "Dinner",
+    "tofu:100 sweetpotato:110 broccoli:80 oil:5",
+    "Brown tofu in oil and warm the cooked sweet potato and broccoli alongside."
+  ],
+  [
+    "Salmon pea pasta",
+    "Dinner",
+    "salmon:80 pasta:100 peas:70 lemon:10",
+    "Warm cooked pasta and peas. Flake cooked salmon into the pasta and add lemon."
+  ],
+  [
+    "Kidney bean mushroom bowl",
+    "Dinner",
+    "kidneybeans:100 mushroom:70 quinoa:100 oil:5",
+    "Warm cooked beans and mushrooms in oil. Serve with cooked quinoa."
+  ],
+  [
+    "Chicken tomato quinoa",
+    "Dinner",
+    "chicken:90 quinoa:100 tomato:70 oil:5",
+    "Warm cooked chicken and quinoa. Add chopped tomato and finish with oil."
+  ],
+  [
+    "Cod corn rice",
+    "Dinner",
+    "cod:90 corn:70 rice:110 oil:5",
+    "Warm cooked cod, corn and rice. Flake cod over the rice and drizzle with oil."
+  ],
+  [
+    "Lentil tomato pasta",
+    "Dinner",
+    "lentils:110 pasta:100 tomato:80 oil:5",
+    "Warm cooked lentils and chopped tomatoes in oil. Toss with cooked pasta."
+  ],
+  [
+    "Tofu pepper quinoa",
+    "Dinner",
+    "tofu:100 pepper:70 quinoa:100 oil:5",
+    "Saut\u00e9 diced pepper and tofu in oil. Fold into warm cooked quinoa."
+  ],
+  [
+    "Salmon carrot quinoa",
+    "Dinner",
+    "salmon:90 carrot:70 quinoa:100 lemon:10",
+    "Steam the carrots until tender. Serve with warm cooked salmon and quinoa, finished with lemon."
+  ],
+  [
+    "Chicken pea potato",
+    "Dinner",
+    "chicken:90 peas:70 potato:110 oil:5",
+    "Warm cooked chicken, peas and potatoes in oil, stirring gently."
+  ],
+  [
+    "Chickpea sweet potato bowl",
+    "Dinner",
+    "chickpeas:110 sweetpotato:110 spinach:40 oil:5",
+    "Warm cooked chickpeas and sweet potato in oil. Fold in spinach until wilted."
+  ],
+  [
+    "Cod tomato pasta",
+    "Dinner",
+    "cod:90 pasta:110 tomato:80 oil:5",
+    "Warm chopped tomatoes in oil. Add cooked pasta and flaked cooked cod."
+  ]
+]

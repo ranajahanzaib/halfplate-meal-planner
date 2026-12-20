@@ -1,0 +1,268 @@
+{
+  "yogurt": {
+    "fdcId": 170903,
+    "description": "Yogurt, Greek, plain, lowfat",
+    "protein": 9.95,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "berries": {
+    "fdcId": 171711,
+    "description": "Blueberries, raw",
+    "protein": 0.74,
+    "fibre": 2.4,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "strawberry": {
+    "fdcId": 167762,
+    "description": "Strawberries, raw",
+    "protein": 0.67,
+    "fibre": 2.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "banana": {
+    "fdcId": 173944,
+    "description": "Bananas, raw",
+    "protein": 1.09,
+    "fibre": 2.6,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "apple": {
+    "fdcId": 171688,
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "protein": 0.26,
+    "fibre": 2.4,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "chicken": {
+    "fdcId": 171477,
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "protein": 31.02,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "quinoa": {
+    "fdcId": 168917,
+    "description": "Quinoa, cooked",
+    "protein": 4.4,
+    "fibre": 2.8,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "salmon": {
+    "fdcId": 175168,
+    "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+    "protein": 22.1,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "broccoli": {
+    "fdcId": 169967,
+    "description": "Broccoli, cooked, boiled, drained, without salt",
+    "protein": 2.38,
+    "fibre": 3.3,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "avocado": {
+    "fdcId": 171705,
+    "description": "Avocados, raw, all commercial varieties",
+    "protein": 2.0,
+    "fibre": 6.7,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "lentils": {
+    "fdcId": 172421,
+    "description": "Lentils, mature seeds, cooked, boiled, without salt",
+    "protein": 9.02,
+    "fibre": 7.9,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "rice": {
+    "fdcId": 169704,
+    "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+    "protein": 2.74,
+    "fibre": 1.6,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "egg": {
+    "fdcId": 173424,
+    "description": "Egg, whole, cooked, hard-boiled",
+    "protein": 12.58,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "chickpeas": {
+    "fdcId": 173757,
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+    "protein": 8.86,
+    "fibre": 7.6,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "tofu": {
+    "fdcId": 172475,
+    "description": "Tofu, raw, firm, prepared with calcium sulfate",
+    "protein": 17.27,
+    "fibre": 2.3,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "sweetpotato": {
+    "fdcId": 168483,
+    "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+    "protein": 2.01,
+    "fibre": 3.3,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "spinach": {
+    "fdcId": 168462,
+    "description": "Spinach, raw",
+    "protein": 2.86,
+    "fibre": 2.2,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "oil": {
+    "fdcId": 171413,
+    "description": "Oil, olive, salad or cooking",
+    "protein": 0.0,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "tomato": {
+    "fdcId": 170457,
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "protein": 0.88,
+    "fibre": 1.2,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "tuna": {
+    "fdcId": 171986,
+    "description": "Fish, tuna, light, canned in water, without salt, drained solids",
+    "protein": 25.51,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "feta": {
+    "fdcId": 173420,
+    "description": "Cheese, feta",
+    "protein": 14.21,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "pasta": {
+    "fdcId": 168910,
+    "description": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+    "protein": 5.99,
+    "fibre": 3.9,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "carrot": {
+    "fdcId": 170393,
+    "description": "Carrots, raw",
+    "protein": 0.93,
+    "fibre": 2.8,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "cucumber": {
+    "fdcId": 168409,
+    "description": "Cucumber, with peel, raw",
+    "protein": 0.65,
+    "fibre": 0.5,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "corn": {
+    "fdcId": 168525,
+    "description": "Corn, sweet, yellow, cooked, boiled, drained, with salt",
+    "protein": 3.41,
+    "fibre": 2.4,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "mushroom": {
+    "fdcId": 168537,
+    "description": "Mushrooms, white, cooked, boiled, drained, with salt",
+    "protein": 2.17,
+    "fibre": 2.2,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "pepper": {
+    "fdcId": 170108,
+    "description": "Peppers, sweet, red, raw",
+    "protein": 0.99,
+    "fibre": 2.1,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "hummus": {
+    "fdcId": 174289,
+    "description": "Hummus, commercial",
+    "protein": 7.78,
+    "fibre": 5.5,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "cottage": {
+    "fdcId": 167703,
+    "description": "Cheese, cottage, lowfat, 1% milkfat, lactose reduced",
+    "protein": 12.4,
+    "fibre": 0.6,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "cod": {
+    "fdcId": 171956,
+    "description": "Fish, cod, Atlantic, cooked, dry heat",
+    "protein": 22.83,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "peas": {
+    "fdcId": 170102,
+    "description": "Peas, green, cooked, boiled, drained, with salt",
+    "protein": 5.36,
+    "fibre": 5.5,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "walnuts": {
+    "fdcId": 170187,
+    "description": "Nuts, walnuts, english",
+    "protein": 15.23,
+    "fibre": 6.7,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "pumpkin": {
+    "fdcId": 168450,
+    "description": "Pumpkin, canned, without salt",
+    "protein": 1.1,
+    "fibre": 2.9,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "milk": {
+    "fdcId": 170870,
+    "description": "Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids and vitamin A and vitamin D",
+    "protein": 3.48,
+    "fibre": 0.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "kidneybeans": {
+    "fdcId": 173740,
+    "description": "Beans, kidney, all types, mature seeds, cooked, boiled, without salt",
+    "protein": 8.67,
+    "fibre": 6.4,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "lemon": {
+    "fdcId": 167746,
+    "description": "Lemons, raw, without peel",
+    "protein": 1.1,
+    "fibre": 2.8,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "ginger": {
+    "fdcId": 169231,
+    "description": "Ginger root, raw",
+    "protein": 1.82,
+    "fibre": 2.0,
+    "source": "USDA SR Legacy 2018-04"
+  },
+  "potato": {
+    "fdcId": 170114,
+    "description": "Potatoes, boiled, cooked in skin, flesh, with salt",
+    "protein": 1.87,
+    "fibre": 2.0,
+    "source": "USDA SR Legacy 2018-04"
+  }
+}
